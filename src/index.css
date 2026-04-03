@@ -1,0 +1,11 @@
+:root { --sans: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; --heading: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--sans); color: #1f333d; background: #f9fbfc; line-height: 1.45; }
+#root { min-height: 100vh; }
+h1, h2, h3 { color: #163240; margin: 0 0 0.8rem; }
+h1 { font-size: clamp(1.6rem, 2.8vw, 2.9rem); }
+h2 { font-size: clamp(1.3rem, 2.2vw, 2rem); }
+input, textarea, button { font: inherit; }
+input, textarea { border: 1px solid #d9dee2; border-radius: 6px; padding: 0.75rem; }
+textarea { min-height: 110px; }
+button { cursor: pointer; }

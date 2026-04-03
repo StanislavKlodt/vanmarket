@@ -1,0 +1,29 @@
+.site-header { background: #f8f9f9; border-bottom: 1px solid #e5e7e7; box-shadow: 0 1px 4px rgba(19, 35, 49, 0.06); }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 0.45rem 1rem; font-size: 0.82rem; color: #395157; max-width: 1180px; margin: 0 auto; }
+.topbar-left a, .topbar-right a { color: #37575f; margin-right: 1rem; text-decoration: none; }
+.topbar-right a:last-child { margin-right: 0; }
+.topbar-right a:hover, .topbar-left a:hover { color: #0f4f7a; }
+.main-nav { display: flex; align-items: center; justify-content: space-between; padding: 0.9rem 1rem; max-width: 1180px; margin: 0 auto; gap: 1rem; }
+.main-nav .brand { font-weight: 800; color: #0f4f7a; text-decoration: none; font-size: 1.3rem; letter-spacing: 0.03em; }
+.main-nav nav { display: flex; gap: 0.7rem; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.main-nav nav::-webkit-scrollbar { height: 5px; }
+.main-nav nav::-webkit-scrollbar-thumb { background: rgba(15, 79, 122, 0.4); border-radius: 999px; }
+.main-nav nav a { color: #20333b; text-decoration: none; font-weight: 600; padding: 0.35rem 0.45rem; border-radius: 4px; flex-shrink: 0; white-space: nowrap; }
+.main-nav nav a.active, .main-nav nav a:hover { background: #dde7eb; color: #0f4f7a; }
+.btn-ghost { padding: 0.45rem 0.95rem; border: 1px solid #0f4f7a; color: #0f4f7a; text-decoration: none; border-radius: 5px; font-weight: 600; white-space: nowrap; }
+.btn-ghost:hover { background: #eff6fb; }
+@media (max-width: 1024px) {
+  .topbar, .main-nav { flex-wrap: wrap; padding: 0.8rem 0.9rem; }
+  .topbar { gap: 0.5rem; }
+  .main-nav { gap: 0.5rem; align-items: flex-start; }
+  .main-nav nav { width: 100%; justify-content: start; }
+  .btn-ghost { width: 100%; text-align: center; }
+}
+@media (max-width: 700px) {
+  .topbar, .main-nav { flex-direction: column; }
+  .topbar-left, .topbar-right { width: 100%; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .topbar-left a, .topbar-right a { margin-right: 0; }
+  .main-nav nav { width: 100%; justify-content: space-between; }
+  .main-nav .brand { margin-bottom: 0.35rem; }
+}
+
